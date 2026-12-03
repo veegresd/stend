@@ -1,0 +1,18 @@
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.sim1~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Student examples build files
+/Stand_Examples_v1.3/**/*.elf
+/Stand_Examples_v1.3/**/*.o
+/Stand_Examples_v1.3/**/build/
